@@ -1,4 +1,4 @@
-`<data-colorscheme="dark">
+``<data-colorscheme="dark">
 
 <div id="fb-root"></div>
 <script>(function(d, s, id) {
@@ -9,4 +9,4 @@
   fjs.parentNode.insertBefore(js, fjs);
 }(document, 'script', 'facebook-jssdk'));</script>
 <div class="fb-comments" data-href="http://mtgclub.wikidot.com/start" data-width="100%" data-numposts="20"></div>
-</data>`
+</data>``
